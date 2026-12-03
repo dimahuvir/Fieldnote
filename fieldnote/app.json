@@ -7,7 +7,7 @@
     "userInterfaceStyle": "dark",
     "backgroundColor": "#10150D",
     "android": {
-      "package": "com.yourgithubusername.fieldnote"
+      "package": "com.dimahuvir.fieldnote"
     },
     "ios": {
       "bundleIdentifier": "com.yourgithubusername.fieldnote"
