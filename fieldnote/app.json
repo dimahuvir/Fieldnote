@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "FIELDNOTE",
+    "slug": "fieldnote",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#10150D",
+    "android": {
+      "package": "com.yourgithubusername.fieldnote"
+    },
+    "ios": {
+      "bundleIdentifier": "com.yourgithubusername.fieldnote"
+    }
+  }
+}
